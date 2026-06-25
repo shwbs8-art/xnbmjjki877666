@@ -1,0 +1,17 @@
+{
+  "name": "discord-protection-bot",
+  "version": "1.0.0",
+  "description": "بوت ديسكورد للحماية والتحكم - يحمي الرتب والرومات ومنع السبام والتكت",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node --watch bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.0",
+    "dotenv": "^16.4.5"
+  },
+  "author": "MiniMax Agent",
+  "license": "MIT"
+}
